@@ -60,7 +60,7 @@ This project provides an intuitive graphical user interface (GUI) to communicate
 
 ## 📚 Documentation
 
-For more information about pycomm3, visit: [pycomm3 GitHub Repository](https://github.com/ottoykh/pycomm3)
+For more information about pycomm3, visit: [pycomm3 GitHub Repository](https://github.com/ottowayi/pycomm3)
 
 For Wago 750-363 specifications, refer to the official Wago documentation.
 
